@@ -1,0 +1,9 @@
+package com.poc.Transaction.repository;
+
+import com.poc.Transaction.entity.Transaction;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface TransactionRepository extends JpaRepository<Transaction, Long> {
+}
